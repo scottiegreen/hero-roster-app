@@ -11,7 +11,7 @@ type Hero = {
   power: string;
   family: string;
   image: string;
-};
+};mm
 
 export default function Page() {
   const [heroes, setHeroes] = useState<Hero[]>([]);
